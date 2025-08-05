@@ -1,0 +1,27 @@
+{
+  // https://nuxt.com/docs/guide/concepts/typescript
+  "files": [],
+  "compilerOptions": {
+    // ... 其他配置 ...
+    "baseUrl": ".", // 這通常表示相對路徑是從 tsconfig.json 所在目錄開始計算
+    "paths": {
+      "@/*": [
+        "src/*"
+      ] // 這裡定義了 @/ 對應到 src/
+    }
+  },
+  "references": [
+    {
+      "path": "./.nuxt/tsconfig.app.json"
+    },
+    {
+      "path": "./.nuxt/tsconfig.server.json"
+    },
+    {
+      "path": "./.nuxt/tsconfig.shared.json"
+    },
+    {
+      "path": "./.nuxt/tsconfig.node.json"
+    }
+  ]
+}
