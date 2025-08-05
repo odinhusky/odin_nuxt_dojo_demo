@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h2>Home</h2>
+    <h2>Hi, this is my Home Page</h2>
     <p>
       Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam, ipsam
       voluptatibus unde explicabo fugit nisi repellendus dicta dolores amet
